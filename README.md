@@ -48,3 +48,7 @@ Universe Research is a comparative research notebook on reality, consciousness, 
 
 ## Status
 Initial literature review and research roadmap. No new empirical experiments have been performed. The bibliography is not exhaustive; some inherited references require independent verification.
+
+
+## Adaptive Life Navigation
+[Исследование навигации по жизни, типы обратной связи и примеры (16.12.2026)](research/2026-12-16-adaptive-life-navigation.md). Практическая поддержка решений; внешний канал коммуникации не установлен.
