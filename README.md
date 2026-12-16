@@ -52,3 +52,7 @@ Initial literature review and research roadmap. No new empirical experiments hav
 
 ## Adaptive Life Navigation
 [Исследование навигации по жизни, типы обратной связи и примеры (16.12.2026)](research/2026-12-16-adaptive-life-navigation.md). Практическая поддержка решений; внешний канал коммуникации не установлен.
+
+
+## Automated Scientific Discovery / Автоматизированное научное открытие
+[Обзор исследований и архитектура интерфейса исследования среды (16.12.2026)](research/2026-12-16-automated-scientific-discovery.md) — BACON, AI Feynman, Adam, Coscientist, A-Lab, AskNature, PySR, причинный анализ и выбор экспериментов; связь с EII/FME/FML и план прототипа. Обзор не является доказательством персональной коммуникации со Вселенной.
